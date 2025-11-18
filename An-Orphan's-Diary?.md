@@ -1,0 +1,4 @@
+# An Orphan's Diary?
+You may be confused. This title isn't anywhere to be found but here. Well, that's not entirely true. Here in the wiki part, a link to my newest series is here. Right here! Check it out here: [An Orphan's Diary](https://docs.google.com/document/d/1yTDiVFawaX3omjzzGjhUM4dtxYnr_f0mO25BE0lkm0A/edit?tab=t.29ebzbi76dj1#heading=h.t9o35jibfx49)
+## What is it?
+"An Orphan's Diary" is set in a "Poppy Playtime" AU! (Alternate Universe) about a girl who is an orphan. She, goes into this children's toy factory, trying to score high to qualify into it's newest feature: PlayCare. Will she get in, or will something else creep up and destroy her dream. Find out now! (Disclaimer: NOT FINISHED AS OF NOW!!) There is no shipping, so everyone is allowed. (Considering it's made by a less-than-13-year-old) (First few chapters are a little cringe and boring, them being the intro and oldest.)
